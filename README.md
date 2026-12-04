@@ -23,7 +23,3 @@ Single Terraform project deploying Docker containers and KVM VMs on a shared hyp
 | victoria-win-srv | Windows Server 2025 | 2 | 2GB |
 | victoria-ubuntu-srv | Ubuntu 26.04 | 1 | 2GB |
 
-## terraform.tfvars Example (redacted)
-student_name = "yourname"
-networks = ["devops", "internal", "web"]
-corp_octet = 51
